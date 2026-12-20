@@ -74,6 +74,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       id-token: write
+    # PyPI must register padrisimo/mcp-wasm-sandbox + release.yml as a trusted publisher.
     steps:
       - uses: actions/download-artifact@v4
         with:

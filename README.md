@@ -22,7 +22,8 @@ Wasmtime sandbox with a hard fuel budget and a hard linear-memory ceiling.
 
 Everything below is verified by the test suite and by the commands shown here.
 Version 0.1.2 of the Python bindings is published on PyPI, with wheels for
-CPython 3.12 on macOS arm64 and x86_64. Build from source for other platforms.
+CPython 3.10-3.15 on Linux (x86_64/aarch64), macOS (x86_64/arm64) and Windows
+(x86_64), plus an sdist.
 
 ## Requirements
 
